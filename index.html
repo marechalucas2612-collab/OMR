@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OMR — Tableau Tactique</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="compatibility-styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Instrument+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        
+        <header class="header">
+            <div class="logo">ARGIOS</div>
+            <input type="text" id="playerSearch" class="search-bar" placeholder="Rechercher un joueur...">
+        </header>
+
+        <aside class="sidebar-players">
+            <div class="sidebar-header">
+                <div class="sidebar-title">Équipe (40)</div>
+            </div>
+            <div class="players-list" id="playerList"></div>
+        </aside>
+
+        <main class="field-container">
+            <div class="field-controls">
+                <div class="control-group">
+                    <span class="control-label">Zone</span>
+                    <div class="button-group">
+                        <button class="filter-btn active" data-filter="global">Globale</button>
+                        <button class="filter-btn" data-filter="defense">Défense</button>
+                        <button class="filter-btn" data-filter="attack">Attaque</button>
+                    </div>
+                </div>
+
+                <div class="control-group">
+                    <span class="control-label">Connexions</span>
+                    <div class="button-group">
+                        <button class="filter-btn active" data-conn="all">Toutes</button>
+                        <button class="filter-btn" data-conn="primary">Primaires</button>
+                        <button class="filter-btn" data-conn="secondary">Secondaires</button>
+                    </div>
+                </div>
+
+                <div class="legend">
+                    <div class="legend-item">
+                        <div class="legend-line primary"></div>
+                        <span>Bloc Principal</span>
+                    </div>
+                    <div class="legend-item">
+                        <div class="legend-line secondary"></div>
+                        <span>Support</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="field-wrapper">
+                <svg id="pitch" viewBox="0 0 800 1100" preserveAspectRatio="xMidYMid meet">
+    <defs>
+        <linearGradient id="fieldGradient" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#170934"/> <stop offset="50%" stop-color="#352A4B"/> <stop offset="100%" stop-color="#170934"/>
+        </linearGradient>
+        
+        <filter id="glow">
+            <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+            <feMerge>
+                <feMergeNode in="coloredBlur"/>
+                <feMergeNode in="SourceGraphic"/>
+            </feMerge>
+        </filter>
+    </defs>
+    
+    <rect x="0" y="0" width="800" height="1100" fill="url(#fieldGradient)" rx="20"/>
+    
+    <g stroke="#938DA0" stroke-width="2" fill="none" opacity="0.4">
+        <rect x="50" y="30" width="700" height="1040" rx="15"/>
+        <line x1="50" y1="550" x2="750" y2="550" stroke-dasharray="12 8"/> <circle cx="400" cy="550" r="70"/>
+        
+        <line x1="50" y1="100" x2="750" y2="100" stroke-width="3" stroke="#CBC9CD" opacity="0.6"/> <line x1="50" y1="1000" x2="750" y2="1000" stroke-width="3" stroke="#CBC9CD" opacity="0.6"/>
+        
+        <line x1="50" y1="310" x2="750" y2="310" stroke-dasharray="8 6"/>
+        <line x1="50" y1="790" x2="750" y2="790" stroke-dasharray="8 6"/>
+    </g>
+
+    <g id="connections"></g>
+    <g id="positionLabels"></g>
+    <g id="fieldPlayers"></g>
+</svg>
+            </div>
+        </main>
+
+        <aside class="sidebar-stats">
+            <div class="stats-section">
+                <h3 class="stats-title">Résumé Tactique</h3>
+                <div class="stat-card">
+                    <div class="stat-label">Joueurs positionnés</div>
+                    <div class="stat-value" id="positionedCount">0/15</div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressBar" style="width: 0%"></div>
+                    </div>
+                </div>
+                <button id="resetPositionsBtn">Réinitialiser Positions</button>
+            </div>
+
+            <div class="stats-section" id="playerDetailSection" style="display: none;">
+                <h3 class="stats-title">Joueur Sélectionné</h3>
+                <div class="stat-card">
+                    <div id="playerDetailContent"></div>
+                </div>
+            </div>
+
+            <div class="stats-section">
+                <h3 class="stats-title">État de l'équipe</h3>
+                <div class="stat-card">
+                    <div class="stat-label" id="temperatureLabel">Température: ○ Aucune</div>
+                    <div class="progress-bar" id="temperatureBar">
+                        <div class="progress-fill" style="width: 0%"></div>
+                    </div>
+                </div>
+                
+                <div class="stat-card">
+                    <div class="indicator-group">
+                        <div class="indicator">
+                            <div class="indicator-dot green"></div>
+                            <span>Bonne</span>
+                        </div>
+                        <div class="indicator">
+                            <div class="indicator-dot yellow"></div>
+                            <span>Neutre</span>
+                        </div>
+                        <div class="indicator">
+                            <div class="indicator-dot red"></div>
+                            <span>Tension</span>
+                        </div>
+                    </div>
+                </div>
+
+                <button id="optimizeTeamBtn" class="optimize-btn">Composition Optimale</button>
+            </div>
+
+            <div class="stats-section">
+                <h3 class="stats-title">Connexions Actives</h3>
+                <div class="stat-card">
+                    <div class="stat-label">Primaires</div>
+                    <div class="stat-value" id="primaryCount">0</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-label">Secondaires</div>
+                    <div class="stat-value" id="secondaryCount">0</div>
+                </div>
+            </div>
+        </aside>
+    </div>
+
+    
+    <div id="playerModal" class="modal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <div class="modal-title">Profil Joueur</div>
+                <button class="modal-close" id="closeModalBtn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="player-profile-section">
+                    <div class="player-avatar-large" id="playerAvatarLarge"></div>
+                    <div class="player-header-info">
+                        <h2 id="playerModalName"></h2>
+                        <p id="playerModalProfile"></p>
+                    </div>
+                </div>
+
+                <div class="modal-section">
+                    <h3>Informations</h3>
+                    <div class="info-grid">
+                        <div class="info-item">
+                            <span class="info-label">Type Personnalité</span>
+                            <span class="info-value" id="playerModalType"></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Position</span>
+                            <span class="info-value" id="playerModalPosition"></span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">N° Maillot</span>
+                            <span class="info-value" id="playerModalNumber"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="modal-section">
+                    <h3>Compatibilités</h3>
+                    <div class="compatibility-grid" id="compatibilityGrid"></div>
+                </div>
+
+                <div class="modal-section">
+                    <h3>Connexions sur le Terrain</h3>
+                    <div class="connections-list" id="connectionsList"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+

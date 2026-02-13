@@ -1,0 +1,32 @@
+{
+  "name": "omr-coach-dashboard-api",
+  "version": "1.0.0",
+  "description": "API Backend pour OMR Club Coach Dashboard",
+  "main": "server-example.js",
+  "scripts": {
+    "start": "node server-example.js",
+    "dev": "nodemon server-example.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "rugby",
+    "coach",
+    "dashboard",
+    "argios",
+    "compatibility"
+  ],
+  "author": "OMR Club",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "body-parser": "^1.20.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  }
+}

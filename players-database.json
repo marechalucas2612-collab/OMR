@@ -1,0 +1,404 @@
+{
+  "players": [
+    {
+      "id": 1,
+      "name": "Lucas Marechal",
+      "initials": "LM",
+      "profile": "Meneur de jeu",
+      "personalityType": "A",
+      "club": "Toulouse",
+      "position": "Demi de mêlée",
+      "number": 9
+    },
+    {
+      "id": 2,
+      "name": "Grégory Alldritt",
+      "initials": "GA",
+      "profile": "Battant",
+      "personalityType": "B",
+      "club": "La Rochelle",
+      "position": "N°8",
+      "number": 8
+    },
+    {
+      "id": 3,
+      "name": "Maxime Médard",
+      "initials": "MM",
+      "profile": "Arrière de confiance",
+      "personalityType": "C",
+      "club": "Toulouse",
+      "position": "Arrière",
+      "number": 15
+    },
+    {
+      "id": 4,
+      "name": "Louis Bielle-Biarrey",
+      "initials": "LBB",
+      "profile": "Ailier dynamique",
+      "personalityType": "D",
+      "club": "La Rochelle",
+      "position": "Ailier droit",
+      "number": 14
+    },
+    {
+      "id": 5,
+      "name": "Peato Mauvaka",
+      "initials": "PM",
+      "profile": "Talonneur solide",
+      "personalityType": "C",
+      "club": "Toulouse",
+      "position": "Talonneur",
+      "number": 2
+    },
+    {
+      "id": 6,
+      "name": "Julien Marchand",
+      "initials": "JM",
+      "profile": "Leader offensif",
+      "personalityType": "B",
+      "club": "La Rochelle",
+      "position": "Talonneur",
+      "number": 2
+    },
+    {
+      "id": 7,
+      "name": "Cyril Cazeaux",
+      "initials": "CC",
+      "profile": "Pilier expérimenté",
+      "personalityType": "C",
+      "club": "Bordeaux",
+      "position": "Pilier",
+      "number": 1
+    },
+    {
+      "id": 8,
+      "name": "Uini Atonio",
+      "initials": "UA",
+      "profile": "Puissance brute",
+      "personalityType": "B",
+      "club": "La Rochelle",
+      "position": "Pilier",
+      "number": 3
+    },
+    {
+      "id": 9,
+      "name": "Paul Willemse",
+      "initials": "PW",
+      "profile": "Deuxième ligne agressif",
+      "personalityType": "B",
+      "club": "Montpellier",
+      "position": "Deuxième ligne",
+      "number": 5
+    },
+    {
+      "id": 10,
+      "name": "Romain Taofifenua",
+      "initials": "RT",
+      "profile": "Défenseur imposant",
+      "personalityType": "C",
+      "club": "Toulouse",
+      "position": "Deuxième ligne",
+      "number": 4
+    },
+    {
+      "id": 11,
+      "name": "François Cros",
+      "initials": "FC",
+      "profile": "Flanker en or",
+      "personalityType": "A",
+      "club": "Toulouse",
+      "position": "Flanker",
+      "number": 6
+    },
+    {
+      "id": 12,
+      "name": "Mohamed Haouas",
+      "initials": "MH",
+      "profile": "Combattant",
+      "personalityType": "B",
+      "club": "Montpellier",
+      "position": "Pilier",
+      "number": 1
+    },
+    {
+      "id": 13,
+      "name": "Virimi Vakatawa",
+      "initials": "VV",
+      "profile": "Centre explosif",
+      "personalityType": "D",
+      "club": "Racing 92",
+      "position": "Centre",
+      "number": 12
+    },
+    {
+      "id": 14,
+      "name": "Romain Ntamack",
+      "initials": "RN",
+      "profile": "Ouverture talentueuse",
+      "personalityType": "A",
+      "club": "Toulouse",
+      "position": "Demi d'ouverture",
+      "number": 10
+    },
+    {
+      "id": 15,
+      "name": "Matthieu Jalibert",
+      "initials": "MJ",
+      "profile": "Ouverture créative",
+      "personalityType": "A",
+      "club": "Bordeaux",
+      "position": "Demi d'ouverture",
+      "number": 10
+    },
+    {
+      "id": 16,
+      "name": "Teddy Thomas",
+      "initials": "TT",
+      "profile": "Ailier rapide",
+      "personalityType": "B",
+      "club": "Racing 92",
+      "position": "Ailier gauche",
+      "number": 11
+    },
+    {
+      "id": 17,
+      "name": "Gabin Villière",
+      "initials": "GV",
+      "profile": "Ailier powerful",
+      "personalityType": "B",
+      "club": "Toulon",
+      "position": "Ailier droit",
+      "number": 14
+    },
+    {
+      "id": 18,
+      "name": "Damian Penaud",
+      "initials": "DP",
+      "profile": "Arrière athlétique",
+      "personalityType": "B",
+      "club": "Clermont",
+      "position": "Arrière",
+      "number": 15
+    },
+    {
+      "id": 19,
+      "name": "Anthony Jelonch",
+      "initials": "AJ",
+      "profile": "Flanker militant",
+      "personalityType": "B",
+      "club": "Toulouse",
+      "position": "Flanker",
+      "number": 7
+    },
+    {
+      "id": 20,
+      "name": "Gael Fickou",
+      "initials": "GF",
+      "profile": "Centre défenseur",
+      "personalityType": "C",
+      "club": "Stade Français",
+      "position": "Centre",
+      "number": 13
+    },
+    {
+      "id": 21,
+      "name": "Charles Ollivon",
+      "initials": "CO",
+      "profile": "Capitaine N°8",
+      "personalityType": "A",
+      "club": "Toulon",
+      "position": "N°8",
+      "number": 8
+    },
+    {
+      "id": 22,
+      "name": "Thibault Flament",
+      "initials": "TF",
+      "profile": "Deuxième ligne robuste",
+      "personalityType": "C",
+      "club": "Stade Français",
+      "position": "Deuxième ligne",
+      "number": 4
+    },
+    {
+      "id": 23,
+      "name": "Fabien Galthié",
+      "initials": "FG",
+      "profile": "Demi de mêlée senior",
+      "personalityType": "A",
+      "club": "Montpellier",
+      "position": "Demi de mêlée",
+      "number": 9
+    },
+    {
+      "id": 24,
+      "name": "Jean-Baptiste Gros",
+      "initials": "JBG",
+      "profile": "Pilier aggressive",
+      "personalityType": "B",
+      "club": "Toulouse",
+      "position": "Pilier",
+      "number": 1
+    },
+    {
+      "id": 25,
+      "name": "Léo Coly",
+      "initials": "LC",
+      "profile": "Flanker énergique",
+      "personalityType": "D",
+      "club": "La Rochelle",
+      "position": "Flanker",
+      "number": 7
+    },
+    {
+      "id": 26,
+      "name": "Noé Bussière",
+      "initials": "NB",
+      "profile": "Demi d'ouverture alternative",
+      "personalityType": "C",
+      "club": "Brive",
+      "position": "Demi d'ouverture",
+      "number": 10
+    },
+    {
+      "id": 27,
+      "name": "Sevu Reece",
+      "initials": "SR",
+      "profile": "Ailier précis",
+      "personalityType": "A",
+      "club": "Racing 92",
+      "position": "Ailier",
+      "number": 11
+    },
+    {
+      "id": 28,
+      "name": "Anthony Bouthier",
+      "initials": "AB",
+      "profile": "Arrière de secours",
+      "personalityType": "C",
+      "club": "Toulouse",
+      "position": "Arrière",
+      "number": 15
+    },
+    {
+      "id": 29,
+      "name": "Janis Brugnara",
+      "initials": "JB",
+      "profile": "Pilier fiable",
+      "personalityType": "C",
+      "club": "Grenoble",
+      "position": "Pilier",
+      "number": 3
+    },
+    {
+      "id": 30,
+      "name": "Boris Pamo",
+      "initials": "BP",
+      "profile": "Pilier polyvalent",
+      "personalityType": "B",
+      "club": "Clermont",
+      "position": "Pilier",
+      "number": 1
+    },
+    {
+      "id": 31,
+      "name": "Florian Verhaeghe",
+      "initials": "FV",
+      "profile": "Deuxième ligne jeune",
+      "personalityType": "D",
+      "club": "Toulouse",
+      "position": "Deuxième ligne",
+      "number": 5
+    },
+    {
+      "id": 32,
+      "name": "Sam Lousi",
+      "initials": "SL",
+      "profile": "Flanker athlétique",
+      "personalityType": "B",
+      "club": "Brive",
+      "position": "Flanker",
+      "number": 6
+    },
+    {
+      "id": 33,
+      "name": "Matthieu Hériteau",
+      "initials": "MH",
+      "profile": "Centre défenseur",
+      "personalityType": "C",
+      "club": "Perpignan",
+      "position": "Centre",
+      "number": 12
+    },
+    {
+      "id": 34,
+      "name": "Raphaël Lagarde",
+      "initials": "RL",
+      "profile": "Talonneur alternatif",
+      "personalityType": "B",
+      "club": "Montpellier",
+      "position": "Talonneur",
+      "number": 2
+    },
+    {
+      "id": 35,
+      "name": "Baptiste Pesenti",
+      "initials": "BP",
+      "profile": "N°8 de banc",
+      "personalityType": "D",
+      "club": "Clermont",
+      "position": "N°8",
+      "number": 8
+    },
+    {
+      "id": 36,
+      "name": "Joss Jaimari",
+      "initials": "JJ",
+      "profile": "Demi d'ouverture prospect",
+      "personalityType": "A",
+      "club": "Stade Français",
+      "position": "Demi d'ouverture",
+      "number": 10
+    },
+    {
+      "id": 37,
+      "name": "Shatner Tabuai-Fidow",
+      "initials": "STF",
+      "profile": "Centre impact",
+      "personalityType": "B",
+      "club": "Lyon",
+      "position": "Centre",
+      "number": 12
+    },
+    {
+      "id": 38,
+      "name": "Timothée Lamothe",
+      "initials": "TL",
+      "profile": "Ailier de transition",
+      "personalityType": "C",
+      "club": "Toulonnais",
+      "position": "Ailier",
+      "number": 11
+    },
+    {
+      "id": 39,
+      "name": "Jérôme Luatua",
+      "initials": "JL",
+      "profile": "Flanker expérience",
+      "personalityType": "A",
+      "club": "Bordeaux",
+      "position": "Flanker",
+      "number": 6
+    },
+    {
+      "id": 40,
+      "name": "Théo Mkhize",
+      "initials": "TM",
+      "profile": "Arrière jeune talent",
+      "personalityType": "D",
+      "club": "Montpellier",
+      "position": "Arrière",
+      "number": 15
+    }
+  ]
+}
